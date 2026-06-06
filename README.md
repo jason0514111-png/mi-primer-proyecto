@@ -2,11 +2,11 @@
 
 Este es un proyecto de prueba creado con Claude Code.
 
-## Descripcion
+## Descripción
 
 Un repositorio de ejemplo para aprender a colaborar con Git y GitHub.
 
-## Como empezar
+## Cómo empezar
 
 1. Clona el repositorio
 2. Explora los archivos
